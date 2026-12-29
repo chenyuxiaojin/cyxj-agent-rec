@@ -4,7 +4,7 @@
 
 > cyxj-agent-rec (command `rec`) is a background terminal recorder for AI coding agents on macOS: the agent opens its own terminal in a private tmux server, types, presses keys, reads the screen, and exports an MP4 that looks like a real Terminal.app window — without touching your keyboard, mouse or windows, so you keep using the computer while it records.
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: PolyForm Noncommercial](https://img.shields.io/badge/License-PolyForm%20Noncommercial-yellow.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/macOS-only-black)](#requirements)
 [![Python](https://img.shields.io/badge/Python-3.11%2B-blue)](#requirements)
 [![YouTube](https://img.shields.io/badge/YouTube-@cyxj__ai-red)](https://www.youtube.com/@cyxj_ai)
@@ -161,4 +161,4 @@ Made by [@cyxj_ai](https://www.youtube.com/@cyxj_ai), a non-programmer building 
 
 ## License
 
-[MIT](LICENSE)
+[PolyForm Noncommercial 1.0.0](LICENSE) — free for personal, educational and other noncommercial use; commercial use requires permission.

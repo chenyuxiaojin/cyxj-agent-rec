@@ -4,7 +4,7 @@
 
 > cyxj-agent-rec 是给 AI 编程 agent 用的 macOS 后台终端录屏工具：agent 在一个独立的 tmux 服务里自己开终端、打字、按键、看屏幕，最后导出和 Terminal.app 真实窗口看不出区别的 MP4。全程不碰你的键盘、鼠标和窗口，它录它的，你照常用电脑。
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: PolyForm Noncommercial](https://img.shields.io/badge/License-PolyForm%20Noncommercial-yellow.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/macOS-only-black)](#环境要求)
 [![Python](https://img.shields.io/badge/Python-3.11%2B-blue)](#环境要求)
 [![YouTube](https://img.shields.io/badge/YouTube-@cyxj__ai-red)](https://www.youtube.com/@cyxj_ai)
@@ -160,4 +160,4 @@ tests/                单元测试
 
 ## 许可
 
-[MIT](LICENSE)
+[PolyForm Noncommercial 1.0.0](LICENSE)。个人、学习等非商业用途随便用、随便改；商用请先联系作者。
